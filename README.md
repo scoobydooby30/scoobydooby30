@@ -14,6 +14,6 @@ Here are some ideas to get you started:
 -->
 Senior Software Engineer**
 
-Ex-Microsoft, Uber, Flipkart. Specializing in high-throughput backend infrastructure, zero-downtime modernization, high-availability global platforms (99.99%+), and AI-native developer tooling.
+ Specializing in high-throughput backend infrastructure, zero-downtime modernization, high-availability global platforms (99.99%+), and AI-native developer tooling.
 
 
